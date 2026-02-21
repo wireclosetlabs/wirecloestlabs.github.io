@@ -1,8 +1,11 @@
-title: Cookie
-description: > # this means to ignore newlines until "show_excerpts:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+title: Wire Closet Labs
+# description: > # this means to ignore newlines until "show_excerpts:"
+#   Wire Clost Labs is a DevOps company started in 2019. They offer consulting,
+#   outstaffing, and managed services covering CI/CD, infrastructure as code,
+#   cloud migrations, container orchestration, and security. Their focus is
+#   legacy modernization and full automation, helping businesses across
+#   fintech, SaaS, media, and e-commerce.
+description: Move fast. Break nothing.
 baseurl: "/"
 url: https://cookie-demo.netlify.app # change this URL, this is needed for generating right sitemap
 

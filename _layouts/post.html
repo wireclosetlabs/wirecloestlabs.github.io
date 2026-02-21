@@ -4,7 +4,6 @@ layout: default
 
 
 <article class="font-sans relative py-24 md:py-28 bg-white overflow-hidden" itemscope itemtype="http://schema.org/BlogPosting">
-
   <header class="relative px-4 sm:px-6 lg:px-8">
     <div class="text-lg max-w-prose mx-auto mb-4">
       <h1
@@ -25,17 +24,18 @@ layout: default
       </time>
       {%- endif -%}
       {%- if page.author -%}
-      • {% for author in page.author %}
+      <span class="text-sm mx-2">•</span> 
+      {% for author in page.author %}
       <span itemprop="author text-sm" itemscope itemtype="http://schema.org/Person">
-        <span class="p-author h-card" itemprop="name">{{ author }}</span></span>
-      {%- if forloop.last == false %}, {% endif -%}
+        <span class="p-author h-card text-sm" itemprop="name">
+          {{ author }}{%- if forloop.last == false %}, {% endif -%}
+        </span>
+      </span>
       {% endfor %}
       {%- endif -%}
-    </span></p>
-    <!-- 
-      Please sign up at https://www.soopr.co to personalize share and reaction buttons
-    -->
-    <div class="max-w-prose text-lg mx-auto mt-4 mb-8 soopr-btn soopr-btn-def" style="min-height: 36px;"></div>
+      </span>
+    </p>
+    <div class="max-w-prose text-lg mx-auto mt-4 mb-8"></div>
   </header>
 
   <div class="prose prose-lg px-4 md:px-0 text-gray-700 mx-auto" itemprop="articleBody">
